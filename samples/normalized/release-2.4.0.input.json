@@ -1,0 +1,156 @@
+{
+  "product": "Spare Parts Inventory Manager",
+  "project": "SPIM",
+  "version": "2.4.0",
+  "release_date": "2026-09-15",
+  "included": [
+    {
+      "key": "SPIM-101",
+      "category": "new_features",
+      "type": "Story",
+      "priority": "High",
+      "components": [
+        "Alerts"
+      ],
+      "summary": "Low-stock email alerts",
+      "description": "As a stock manager I want to set a reorder threshold per spare part and get an email when stock level drops below it, so I can reorder before we run out. Thresholds are set on the part detail page under Reorder settings. Alerts are sent once per crossing.",
+      "release_note_field": null
+    },
+    {
+      "key": "SPIM-102",
+      "category": "new_features",
+      "type": "Story",
+      "priority": "High",
+      "components": [
+        "Mobile"
+      ],
+      "summary": "Barcode scan to receive parts (mobile)",
+      "description": "Warehouse staff can scan a part barcode in the mobile app to receive stock against an open purchase order. Supports EAN-13 and Code 128. Quantity can be adjusted after scanning.",
+      "release_note_field": null
+    },
+    {
+      "key": "SPIM-103",
+      "category": "improvements",
+      "type": "Improvement",
+      "priority": "Medium",
+      "components": [
+        "Search"
+      ],
+      "summary": "Speed up stock search",
+      "description": "Added composite index on parts(part_number, name, category). p95 search latency dropped from 4.1s to 0.9s on a 200k-part catalog. No UI change.",
+      "release_note_field": null
+    },
+    {
+      "key": "SPIM-104",
+      "category": "fixed_issues",
+      "type": "Bug",
+      "priority": "High",
+      "components": [
+        "Purchasing"
+      ],
+      "summary": "NPE on PO save when supplier contact is null",
+      "description": "Saving a purchase order threw NPE in PurchaseOrderService if the supplier had no contact person. Users saw a generic 'Something went wrong' error and lost their edits. Fixed by null-checking contact and allowing save.",
+      "release_note_field": null
+    },
+    {
+      "key": "SPIM-105",
+      "category": "fixed_issues",
+      "type": "Bug",
+      "priority": "Critical",
+      "components": [
+        "Transfers"
+      ],
+      "summary": "Stock level wrong after WH transfer",
+      "description": "When two transfers between warehouses touching the same part were submitted within a few seconds, the destination warehouse stock level was counted twice. Added row locking on transfer. Existing wrong counts are not corrected automatically.",
+      "release_note_field": null
+    },
+    {
+      "key": "SPIM-106",
+      "category": "improvements",
+      "type": "Improvement",
+      "priority": "Low",
+      "components": [
+        "Export"
+      ],
+      "summary": "CSV export: add category col",
+      "description": "The parts CSV export now includes a Category column after Part number.",
+      "release_note_field": null
+    },
+    {
+      "key": "SPIM-109",
+      "category": "new_features",
+      "type": "Story",
+      "priority": "Medium",
+      "components": [
+        "Alerts"
+      ],
+      "summary": "Bulk edit reorder points",
+      "description": "",
+      "release_note_field": null
+    },
+    {
+      "key": "SPIM-110",
+      "category": "fixed_issues",
+      "type": "Bug",
+      "priority": "Medium",
+      "components": [
+        "Dashboard"
+      ],
+      "summary": "Dashboard stock chart blank in Safari",
+      "description": "The Stock by category chart on the dashboard did not render in Safari 16 and later because of a date parsing issue. The chart now renders correctly. Workaround before fix: use another browser.",
+      "release_note_field": null
+    },
+    {
+      "key": "SPIM-112",
+      "category": "known_issues",
+      "type": "Bug",
+      "priority": "Medium",
+      "components": [
+        "Mobile"
+      ],
+      "summary": "Barcode scanner fails in low light on older Android",
+      "description": "On Android 9 and earlier, the camera scanner cannot read barcodes in low light. Workaround: turn on the device flashlight from the scanner screen, or enter the part number manually.",
+      "release_note_field": null
+    },
+    {
+      "key": "SPIM-113",
+      "category": "upgrade_notes",
+      "type": "Improvement",
+      "priority": "High",
+      "components": [
+        "API"
+      ],
+      "summary": "API tokens now expire after 90 days",
+      "description": "API tokens created from 2.4.0 expire after 90 days (previously never expired). Existing tokens keep working until 2026-12-15 and then expire. Integrations must generate a new token under Settings > API access.",
+      "release_note_field": null
+    }
+  ],
+  "excluded": [
+    {
+      "key": "SPIM-107",
+      "summary": "Refactor inventory service into modules",
+      "reason": "internal-only label"
+    },
+    {
+      "key": "SPIM-108",
+      "summary": "PO save fails w/o supplier contact (dup)",
+      "reason": "resolution is Duplicate"
+    },
+    {
+      "key": "SPIM-111",
+      "summary": "Dark mode",
+      "reason": "status is In Progress, not Done (unreleased)"
+    },
+    {
+      "key": "SPIM-114",
+      "summary": "Upgrade DB driver to latest minor",
+      "reason": "internal-only label"
+    }
+  ],
+  "flags": [
+    {
+      "key": "SPIM-109",
+      "issue": "Description too thin to write a reliable note. Ask the owner for details."
+    }
+  ]
+}

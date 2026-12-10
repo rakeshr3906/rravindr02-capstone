@@ -1,0 +1,146 @@
+{
+  "product": "Spare Parts Inventory Manager",
+  "project": "SPIM",
+  "version": "2.5.0",
+  "release_date": "2026-11-24",
+  "included": [
+    {
+      "key": "SPIM-201",
+      "category": "new_features",
+      "type": "Story",
+      "priority": "High",
+      "components": [
+        "Reports"
+      ],
+      "summary": "Supplier performance report",
+      "description": "New report under Reports > Suppliers showing on-time delivery rate and average lead time per supplier for a chosen date range. Can be exported to CSV.",
+      "release_note_field": null
+    },
+    {
+      "key": "SPIM-202",
+      "category": "new_features",
+      "type": "Story",
+      "priority": "High",
+      "components": [
+        "Inventory"
+      ],
+      "summary": "Part kits (bundles)",
+      "description": "Users can define a kit made of several spare parts with quantities. Issuing a kit deducts each component from stock in one step. Kits appear in search with a Kit badge.",
+      "release_note_field": null
+    },
+    {
+      "key": "SPIM-203",
+      "category": "improvements",
+      "type": "Improvement",
+      "priority": "Medium",
+      "components": [
+        "Dashboard"
+      ],
+      "summary": "Dashboard loads 2x faster",
+      "description": "Dashboard widgets now load in parallel. Median load time went from 3.2s to 1.5s in our test environment. Results depend on catalog size.",
+      "release_note_field": null
+    },
+    {
+      "key": "SPIM-204",
+      "category": "improvements",
+      "type": "Improvement",
+      "priority": "Medium",
+      "components": [
+        "Audit"
+      ],
+      "summary": "Audit log shows who changed reorder point",
+      "description": "Audit log entries for reorder point changes now include the name of the user who made the change and the old and new values.",
+      "release_note_field": null
+    },
+    {
+      "key": "SPIM-205",
+      "category": "fixed_issues",
+      "type": "Bug",
+      "priority": "High",
+      "components": [
+        "Alerts"
+      ],
+      "summary": "Duplicate low-stock emails when stock hovers around threshold",
+      "description": "If stock level moved above and below the reorder threshold several times in one day, a separate alert email was sent each time. Alerts are now limited to one per part per 24 hours.",
+      "release_note_field": null
+    },
+    {
+      "key": "SPIM-206",
+      "category": "fixed_issues",
+      "type": "Bug",
+      "priority": "Medium",
+      "components": [
+        "Mobile"
+      ],
+      "summary": "Barcode scanner low light fix (Android 9)",
+      "description": "Scanner now automatically turns on the flashlight in low light on Android 9 and earlier. Resolves SPIM-112.",
+      "release_note_field": null
+    },
+    {
+      "key": "SPIM-207",
+      "category": "fixed_issues",
+      "type": "Bug",
+      "priority": "Medium",
+      "components": [
+        "Import"
+      ],
+      "summary": "CSV import fails on files saved from Excel with special chars",
+      "description": "Importing a CSV saved by Excel in Windows-1252 encoding failed with an 'Invalid file' message when part names contained accented letters. The importer now detects the encoding.",
+      "release_note_field": null
+    },
+    {
+      "key": "SPIM-209",
+      "category": "new_features",
+      "type": "Story",
+      "priority": "Medium",
+      "components": [
+        "Search"
+      ],
+      "summary": "Saved search filters",
+      "description": "Users can save filters.",
+      "release_note_field": "You can now save a set of search filters, name it, and reuse it from the Saved filters menu on the Parts page. Saved filters are private to you."
+    },
+    {
+      "key": "SPIM-210",
+      "category": "upgrade_notes",
+      "type": "Improvement",
+      "priority": "High",
+      "components": [
+        "API"
+      ],
+      "summary": "Deprecate v1 REST API",
+      "description": "The v1 REST API is deprecated as of 2.5.0 and will be removed in 3.0. Use the v2 API. Migration guide published in the help center.",
+      "release_note_field": null
+    },
+    {
+      "key": "SPIM-211",
+      "category": "known_issues",
+      "type": "Bug",
+      "priority": "Medium",
+      "components": [
+        "Reports"
+      ],
+      "summary": "PDF export times out for very large reports",
+      "description": "Exporting a report with more than 5,000 rows to PDF can time out after 60 seconds. Workaround: export to CSV, or narrow the date range.",
+      "release_note_field": null
+    }
+  ],
+  "excluded": [
+    {
+      "key": "SPIM-208",
+      "summary": "Report footer misaligned in print view",
+      "reason": "resolution is Won't Do"
+    },
+    {
+      "key": "SPIM-212",
+      "summary": "Migrate CI to new runners",
+      "reason": "internal-only label"
+    },
+    {
+      "key": "SPIM-213",
+      "summary": "Supplier portal login",
+      "reason": "status is To Do, not Done (unreleased)"
+    }
+  ],
+  "flags": []
+}

@@ -1,0 +1,463 @@
+{
+  "_note": "SYNTHETIC sample data created for a capstone demo. Not from a real system.",
+  "project": "SPIM",
+  "version": "2.4.0",
+  "releaseDate": "2026-09-15",
+  "total": 14,
+  "issues": [
+    {
+      "key": "SPIM-101",
+      "fields": {
+        "issuetype": {
+          "name": "Story"
+        },
+        "summary": "Low-stock email alerts",
+        "description": "As a stock manager I want to set a reorder threshold per spare part and get an email when stock level drops below it, so I can reorder before we run out. Thresholds are set on the part detail page under Reorder settings. Alerts are sent once per crossing.",
+        "status": {
+          "name": "Done"
+        },
+        "resolution": {
+          "name": "Done"
+        },
+        "priority": {
+          "name": "High"
+        },
+        "components": [
+          {
+            "name": "Alerts"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.4.0"
+          }
+        ],
+        "labels": [],
+        "resolutiondate": "2026-09-10",
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-102",
+      "fields": {
+        "issuetype": {
+          "name": "Story"
+        },
+        "summary": "Barcode scan to receive parts (mobile)",
+        "description": "Warehouse staff can scan a part barcode in the mobile app to receive stock against an open purchase order. Supports EAN-13 and Code 128. Quantity can be adjusted after scanning.",
+        "status": {
+          "name": "Done"
+        },
+        "resolution": {
+          "name": "Done"
+        },
+        "priority": {
+          "name": "High"
+        },
+        "components": [
+          {
+            "name": "Mobile"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.4.0"
+          }
+        ],
+        "labels": [],
+        "resolutiondate": "2026-09-10",
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-103",
+      "fields": {
+        "issuetype": {
+          "name": "Improvement"
+        },
+        "summary": "Speed up stock search",
+        "description": "Added composite index on parts(part_number, name, category). p95 search latency dropped from 4.1s to 0.9s on a 200k-part catalog. No UI change.",
+        "status": {
+          "name": "Done"
+        },
+        "resolution": {
+          "name": "Done"
+        },
+        "priority": {
+          "name": "Medium"
+        },
+        "components": [
+          {
+            "name": "Search"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.4.0"
+          }
+        ],
+        "labels": [],
+        "resolutiondate": "2026-09-10",
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-104",
+      "fields": {
+        "issuetype": {
+          "name": "Bug"
+        },
+        "summary": "NPE on PO save when supplier contact is null",
+        "description": "Saving a purchase order threw NPE in PurchaseOrderService if the supplier had no contact person. Users saw a generic 'Something went wrong' error and lost their edits. Fixed by null-checking contact and allowing save.",
+        "status": {
+          "name": "Done"
+        },
+        "resolution": {
+          "name": "Done"
+        },
+        "priority": {
+          "name": "High"
+        },
+        "components": [
+          {
+            "name": "Purchasing"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.4.0"
+          }
+        ],
+        "labels": [],
+        "resolutiondate": "2026-09-10",
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-105",
+      "fields": {
+        "issuetype": {
+          "name": "Bug"
+        },
+        "summary": "Stock level wrong after WH transfer",
+        "description": "When two transfers between warehouses touching the same part were submitted within a few seconds, the destination warehouse stock level was counted twice. Added row locking on transfer. Existing wrong counts are not corrected automatically.",
+        "status": {
+          "name": "Done"
+        },
+        "resolution": {
+          "name": "Done"
+        },
+        "priority": {
+          "name": "Critical"
+        },
+        "components": [
+          {
+            "name": "Transfers"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.4.0"
+          }
+        ],
+        "labels": [],
+        "resolutiondate": "2026-09-10",
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-106",
+      "fields": {
+        "issuetype": {
+          "name": "Improvement"
+        },
+        "summary": "CSV export: add category col",
+        "description": "The parts CSV export now includes a Category column after Part number.",
+        "status": {
+          "name": "Done"
+        },
+        "resolution": {
+          "name": "Done"
+        },
+        "priority": {
+          "name": "Low"
+        },
+        "components": [
+          {
+            "name": "Export"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.4.0"
+          }
+        ],
+        "labels": [],
+        "resolutiondate": "2026-09-10",
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-107",
+      "fields": {
+        "issuetype": {
+          "name": "Task"
+        },
+        "summary": "Refactor inventory service into modules",
+        "description": "Tech debt. Split InventoryService, no functional change.",
+        "status": {
+          "name": "Done"
+        },
+        "resolution": {
+          "name": "Done"
+        },
+        "priority": {
+          "name": "Medium"
+        },
+        "components": [
+          {
+            "name": "Platform"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.4.0"
+          }
+        ],
+        "labels": [
+          "internal-only"
+        ],
+        "resolutiondate": "2026-09-10",
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-108",
+      "fields": {
+        "issuetype": {
+          "name": "Bug"
+        },
+        "summary": "PO save fails w/o supplier contact (dup)",
+        "description": "Duplicate of SPIM-104.",
+        "status": {
+          "name": "Done"
+        },
+        "resolution": {
+          "name": "Duplicate"
+        },
+        "priority": {
+          "name": "Medium"
+        },
+        "components": [
+          {
+            "name": "Purchasing"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.4.0"
+          }
+        ],
+        "labels": [],
+        "resolutiondate": "2026-09-10",
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-109",
+      "fields": {
+        "issuetype": {
+          "name": "Story"
+        },
+        "summary": "Bulk edit reorder points",
+        "description": "",
+        "status": {
+          "name": "Done"
+        },
+        "resolution": {
+          "name": "Done"
+        },
+        "priority": {
+          "name": "Medium"
+        },
+        "components": [
+          {
+            "name": "Alerts"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.4.0"
+          }
+        ],
+        "labels": [],
+        "resolutiondate": "2026-09-10",
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-110",
+      "fields": {
+        "issuetype": {
+          "name": "Bug"
+        },
+        "summary": "Dashboard stock chart blank in Safari",
+        "description": "The Stock by category chart on the dashboard did not render in Safari 16 and later because of a date parsing issue. The chart now renders correctly. Workaround before fix: use another browser.",
+        "status": {
+          "name": "Done"
+        },
+        "resolution": {
+          "name": "Done"
+        },
+        "priority": {
+          "name": "Medium"
+        },
+        "components": [
+          {
+            "name": "Dashboard"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.4.0"
+          }
+        ],
+        "labels": [],
+        "resolutiondate": "2026-09-10",
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-111",
+      "fields": {
+        "issuetype": {
+          "name": "Story"
+        },
+        "summary": "Dark mode",
+        "description": "Dark theme for web app. Behind feature flag, planned for Q1 next year.",
+        "status": {
+          "name": "In Progress"
+        },
+        "resolution": null,
+        "priority": {
+          "name": "Medium"
+        },
+        "components": [
+          {
+            "name": "UI"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.4.0"
+          }
+        ],
+        "labels": [
+          "unreleased"
+        ],
+        "resolutiondate": null,
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-112",
+      "fields": {
+        "issuetype": {
+          "name": "Bug"
+        },
+        "summary": "Barcode scanner fails in low light on older Android",
+        "description": "On Android 9 and earlier, the camera scanner cannot read barcodes in low light. Workaround: turn on the device flashlight from the scanner screen, or enter the part number manually.",
+        "status": {
+          "name": "Open"
+        },
+        "resolution": null,
+        "priority": {
+          "name": "Medium"
+        },
+        "components": [
+          {
+            "name": "Mobile"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.4.0"
+          }
+        ],
+        "labels": [
+          "known-issue"
+        ],
+        "resolutiondate": null,
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-113",
+      "fields": {
+        "issuetype": {
+          "name": "Improvement"
+        },
+        "summary": "API tokens now expire after 90 days",
+        "description": "API tokens created from 2.4.0 expire after 90 days (previously never expired). Existing tokens keep working until 2026-12-15 and then expire. Integrations must generate a new token under Settings > API access.",
+        "status": {
+          "name": "Done"
+        },
+        "resolution": {
+          "name": "Done"
+        },
+        "priority": {
+          "name": "High"
+        },
+        "components": [
+          {
+            "name": "API"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.4.0"
+          }
+        ],
+        "labels": [
+          "breaking-change"
+        ],
+        "resolutiondate": "2026-09-10",
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-114",
+      "fields": {
+        "issuetype": {
+          "name": "Task"
+        },
+        "summary": "Upgrade DB driver to latest minor",
+        "description": "Bump driver version. Hotfix branch merged.",
+        "status": {
+          "name": "Done"
+        },
+        "resolution": {
+          "name": "Done"
+        },
+        "priority": {
+          "name": "Medium"
+        },
+        "components": [
+          {
+            "name": "Platform"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.4.0"
+          }
+        ],
+        "labels": [
+          "internal-only"
+        ],
+        "resolutiondate": "2026-09-10",
+        "customfield_10100": null
+      }
+    }
+  ]
+}

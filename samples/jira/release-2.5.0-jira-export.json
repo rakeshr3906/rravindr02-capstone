@@ -1,0 +1,429 @@
+{
+  "_note": "SYNTHETIC sample data created for a capstone demo. Not from a real system.",
+  "project": "SPIM",
+  "version": "2.5.0",
+  "releaseDate": "2026-11-24",
+  "total": 13,
+  "issues": [
+    {
+      "key": "SPIM-201",
+      "fields": {
+        "issuetype": {
+          "name": "Story"
+        },
+        "summary": "Supplier performance report",
+        "description": "New report under Reports > Suppliers showing on-time delivery rate and average lead time per supplier for a chosen date range. Can be exported to CSV.",
+        "status": {
+          "name": "Done"
+        },
+        "resolution": {
+          "name": "Done"
+        },
+        "priority": {
+          "name": "High"
+        },
+        "components": [
+          {
+            "name": "Reports"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.5.0"
+          }
+        ],
+        "labels": [],
+        "resolutiondate": "2026-11-18",
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-202",
+      "fields": {
+        "issuetype": {
+          "name": "Story"
+        },
+        "summary": "Part kits (bundles)",
+        "description": "Users can define a kit made of several spare parts with quantities. Issuing a kit deducts each component from stock in one step. Kits appear in search with a Kit badge.",
+        "status": {
+          "name": "Done"
+        },
+        "resolution": {
+          "name": "Done"
+        },
+        "priority": {
+          "name": "High"
+        },
+        "components": [
+          {
+            "name": "Inventory"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.5.0"
+          }
+        ],
+        "labels": [],
+        "resolutiondate": "2026-11-17",
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-203",
+      "fields": {
+        "issuetype": {
+          "name": "Improvement"
+        },
+        "summary": "Dashboard loads 2x faster",
+        "description": "Dashboard widgets now load in parallel. Median load time went from 3.2s to 1.5s in our test environment. Results depend on catalog size.",
+        "status": {
+          "name": "Done"
+        },
+        "resolution": {
+          "name": "Done"
+        },
+        "priority": {
+          "name": "Medium"
+        },
+        "components": [
+          {
+            "name": "Dashboard"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.5.0"
+          }
+        ],
+        "labels": [],
+        "resolutiondate": "2026-11-12",
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-204",
+      "fields": {
+        "issuetype": {
+          "name": "Improvement"
+        },
+        "summary": "Audit log shows who changed reorder point",
+        "description": "Audit log entries for reorder point changes now include the name of the user who made the change and the old and new values.",
+        "status": {
+          "name": "Done"
+        },
+        "resolution": {
+          "name": "Done"
+        },
+        "priority": {
+          "name": "Medium"
+        },
+        "components": [
+          {
+            "name": "Audit"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.5.0"
+          }
+        ],
+        "labels": [],
+        "resolutiondate": "2026-11-10",
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-205",
+      "fields": {
+        "issuetype": {
+          "name": "Bug"
+        },
+        "summary": "Duplicate low-stock emails when stock hovers around threshold",
+        "description": "If stock level moved above and below the reorder threshold several times in one day, a separate alert email was sent each time. Alerts are now limited to one per part per 24 hours.",
+        "status": {
+          "name": "Done"
+        },
+        "resolution": {
+          "name": "Done"
+        },
+        "priority": {
+          "name": "High"
+        },
+        "components": [
+          {
+            "name": "Alerts"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.5.0"
+          }
+        ],
+        "labels": [],
+        "resolutiondate": "2026-11-14",
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-206",
+      "fields": {
+        "issuetype": {
+          "name": "Bug"
+        },
+        "summary": "Barcode scanner low light fix (Android 9)",
+        "description": "Scanner now automatically turns on the flashlight in low light on Android 9 and earlier. Resolves SPIM-112.",
+        "status": {
+          "name": "Done"
+        },
+        "resolution": {
+          "name": "Done"
+        },
+        "priority": {
+          "name": "Medium"
+        },
+        "components": [
+          {
+            "name": "Mobile"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.5.0"
+          }
+        ],
+        "labels": [],
+        "resolutiondate": "2026-11-16",
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-207",
+      "fields": {
+        "issuetype": {
+          "name": "Bug"
+        },
+        "summary": "CSV import fails on files saved from Excel with special chars",
+        "description": "Importing a CSV saved by Excel in Windows-1252 encoding failed with an 'Invalid file' message when part names contained accented letters. The importer now detects the encoding.",
+        "status": {
+          "name": "Done"
+        },
+        "resolution": {
+          "name": "Done"
+        },
+        "priority": {
+          "name": "Medium"
+        },
+        "components": [
+          {
+            "name": "Import"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.5.0"
+          }
+        ],
+        "labels": [],
+        "resolutiondate": "2026-11-09",
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-208",
+      "fields": {
+        "issuetype": {
+          "name": "Bug"
+        },
+        "summary": "Report footer misaligned in print view",
+        "description": "Cosmetic, will not fix.",
+        "status": {
+          "name": "Done"
+        },
+        "resolution": {
+          "name": "Won't Do"
+        },
+        "priority": {
+          "name": "Medium"
+        },
+        "components": [
+          {
+            "name": "Reports"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.5.0"
+          }
+        ],
+        "labels": [],
+        "resolutiondate": "2026-09-10",
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-209",
+      "fields": {
+        "issuetype": {
+          "name": "Story"
+        },
+        "summary": "Saved search filters",
+        "description": "Users can save filters.",
+        "status": {
+          "name": "Done"
+        },
+        "resolution": {
+          "name": "Done"
+        },
+        "priority": {
+          "name": "Medium"
+        },
+        "components": [
+          {
+            "name": "Search"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.5.0"
+          }
+        ],
+        "labels": [],
+        "resolutiondate": "2026-11-19",
+        "customfield_10100": "You can now save a set of search filters, name it, and reuse it from the Saved filters menu on the Parts page. Saved filters are private to you."
+      }
+    },
+    {
+      "key": "SPIM-210",
+      "fields": {
+        "issuetype": {
+          "name": "Improvement"
+        },
+        "summary": "Deprecate v1 REST API",
+        "description": "The v1 REST API is deprecated as of 2.5.0 and will be removed in 3.0. Use the v2 API. Migration guide published in the help center.",
+        "status": {
+          "name": "Done"
+        },
+        "resolution": {
+          "name": "Done"
+        },
+        "priority": {
+          "name": "High"
+        },
+        "components": [
+          {
+            "name": "API"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.5.0"
+          }
+        ],
+        "labels": [
+          "deprecation"
+        ],
+        "resolutiondate": "2026-11-05",
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-211",
+      "fields": {
+        "issuetype": {
+          "name": "Bug"
+        },
+        "summary": "PDF export times out for very large reports",
+        "description": "Exporting a report with more than 5,000 rows to PDF can time out after 60 seconds. Workaround: export to CSV, or narrow the date range.",
+        "status": {
+          "name": "Open"
+        },
+        "resolution": null,
+        "priority": {
+          "name": "Medium"
+        },
+        "components": [
+          {
+            "name": "Reports"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.5.0"
+          }
+        ],
+        "labels": [
+          "known-issue"
+        ],
+        "resolutiondate": null,
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-212",
+      "fields": {
+        "issuetype": {
+          "name": "Task"
+        },
+        "summary": "Migrate CI to new runners",
+        "description": "Pipeline change only.",
+        "status": {
+          "name": "Done"
+        },
+        "resolution": {
+          "name": "Done"
+        },
+        "priority": {
+          "name": "Medium"
+        },
+        "components": [
+          {
+            "name": "Platform"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.5.0"
+          }
+        ],
+        "labels": [
+          "internal-only"
+        ],
+        "resolutiondate": "2026-09-10",
+        "customfield_10100": null
+      }
+    },
+    {
+      "key": "SPIM-213",
+      "fields": {
+        "issuetype": {
+          "name": "Story"
+        },
+        "summary": "Supplier portal login",
+        "description": "Let suppliers log in to confirm purchase orders. Not started.",
+        "status": {
+          "name": "To Do"
+        },
+        "resolution": null,
+        "priority": {
+          "name": "Medium"
+        },
+        "components": [
+          {
+            "name": "Purchasing"
+          }
+        ],
+        "fixVersions": [
+          {
+            "name": "2.5.0"
+          }
+        ],
+        "labels": [
+          "unreleased"
+        ],
+        "resolutiondate": null,
+        "customfield_10100": null
+      }
+    }
+  ]
+}
