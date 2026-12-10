@@ -97,3 +97,25 @@ Automated: ticket filtering, first draft, 23 rule checks, completeness and leak 
 ## Still to add before Day 8
 - 3-slide deck committed to this repository (see `docs/day8-plan.md`).
 - 2-minute demo video, or a stable link to it.
+
+## Atlassian Jira MCP
+
+The read-only Jira MCP server connects this project to Atlassian project `CP`.
+
+1. Create an Atlassian API token at `https://id.atlassian.com/manage-profile/security/api-tokens`.
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Open this repository in VS Code. Start `atlassian-jira-release-notes` from the MCP server list and enter the Atlassian account email and API token when prompted.
+
+Available tools:
+- `search_issues`: search Jira with JQL
+- `get_issue`: fetch one issue
+- `list_fix_versions`: list versions for the project
+- `normalize_for_release_notes`: apply this repository's inclusion, exclusion, and human-review rules
+
+Example JQL:
+```text
+project = CP AND fixVersion = "Release 1.0"
+```

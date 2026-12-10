@@ -1,0 +1,29 @@
+{
+  "servers": {
+    "atlassian-jira-release-notes": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["${workspaceFolder}/mcp/jira-server.js"],
+      "env": {
+        "ATLASSIAN_BASE_URL": "https://raravindran83.atlassian.net",
+        "ATLASSIAN_PROJECT_KEY": "CP",
+        "ATLASSIAN_EMAIL": "${input:atlassianEmail}",
+        "ATLASSIAN_API_TOKEN": "${input:atlassianApiToken}"
+      }
+    }
+  },
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "atlassianEmail",
+      "description": "Atlassian account email",
+      "password": false
+    },
+    {
+      "type": "promptString",
+      "id": "atlassianApiToken",
+      "description": "Atlassian API token",
+      "password": true
+    }
+  ]
+}

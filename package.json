@@ -1,0 +1,14 @@
+{
+  "name": "rravindr02-capstone-atlassian-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node mcp/jira-server.js",
+    "test": "node --check mcp/jira-server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^4.6.7"
+  }
+}
